@@ -1,0 +1,8 @@
+html, body {
+    width: max-content;
+    height: max-content;
+}
+
+canvas {
+    image-rendering: pixelated;
+}
